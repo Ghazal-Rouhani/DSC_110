@@ -1,4 +1,4 @@
-# DSC110 – Introduction to Data Science & Programming
+## DSC110 – Introduction to Data Science & Programming
 
 # Course overview
 
